@@ -35,10 +35,10 @@ The hosted dashboard is password-protected.
 Authorized reviewer credentials must be provided
 separately through a private channel.
 
-The original v2.0 release has passed hosted testing.
-The corrected submission candidate has passed isolated
-startup and live AI tests. Its hosted regression test
-is pending.
+The corrected v2.0 release was deployed successfully on Railway
+on 29 November 2026 (IST). All eight hosted dashboard modules
+passed targeted regression checks. The public package contains
+the same corrected application code with sanitized historical evidence.
 
 ## Core Capabilities
 
@@ -250,9 +250,15 @@ The corrected candidate passed:
 - 6/6 runtime safety restrictions.
 - Isolated approval persistence and callback tests.
 
-The original Railway release passed browser
-authentication, hosted module checks and
-restart persistence verification.
+The original Railway release passed browser authentication and
+restart persistence verification. The corrected hosted release passed
+8/8 module checks, including fresh AI analysis, numerical consistency,
+read-only Flagsmith connectivity and human review recording.
+Four existing reviews survived redeployment; a fifth approval was
+recorded afterward, bringing the unified audit to ten records
+(five human reviews and five historical management events).
+Production rollout and management writes remain blocked.
+The fifth review has not been independently restart-tested.
 
 See [Validation Summary](docs/VALIDATION.md).
 
