@@ -1,0 +1,21 @@
+{
+  "project": "FlagPilot AI",
+  "created_at_utc": "2026-11-26T12:53:20.409804+00:00",
+  "startup_script": "flagpilot_safe_startup.py",
+  "startup_stages": [
+    "01_startup_preparation",
+    "02_runtime_dependencies",
+    "03_safe_governance",
+    "04_chart_restoration",
+    "05_dashboard_dependencies",
+    "06_dashboard_reconstruction"
+  ],
+  "stage_count": 6,
+  "sha256": "232a126af21b232ee529e817bd7e437c98f5ecfecb827d04cd3f90a5795bcede",
+  "automatic_public_launch": false,
+  "event_ingestion_included": false,
+  "management_publication_included": false,
+  "management_rollback_included": false,
+  "fresh_runtime_test_completed": false,
+  "credentials_intentionally_included": false
+}

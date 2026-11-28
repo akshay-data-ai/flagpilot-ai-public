@@ -1,0 +1,127 @@
+{
+  "application": "FlagPilot AI",
+  "module": "Controlled Feature Management",
+  "audit_generated_at_utc": "2026-11-26T12:20:58.281193+00:00",
+  "project": {
+    "name": "FlagPilot AI",
+    "id": null
+  },
+  "environment": {
+    "name": "Development",
+    "id": null
+  },
+  "feature": {
+    "name": "flagpilot_demo_banner",
+    "id": null,
+    "value": "Welcome to FlagPilot AI"
+  },
+  "lifecycle": {
+    "original_state": "OFF",
+    "published_state": "ON",
+    "restored_state": "OFF",
+    "original_version": "PUBLIC_VERSION_BASELINE",
+    "publication_version": "PUBLIC_VERSION_PUBLICATION",
+    "rollback_version": "PUBLIC_VERSION_ROLLBACK",
+    "lifecycle_completed": true
+  },
+  "verification": {
+    "management_api_verified": true,
+    "sdk_verified": true,
+    "rollback_verified": true,
+    "safety_checks": {
+      "Demo banner restored to OFF": true,
+      "Original banner value preserved": true,
+      "Checkout experiment remains enabled": true,
+      "Checkout default value unchanged": true,
+      "Management API rollback confirmed": true,
+      "Development environment verified": true
+    }
+  },
+  "governance": {
+    "human_approval_required": true,
+    "production_allowed_by_workflow": false,
+    "checkout_targeted_by_workflow": false,
+    "checkout_enabled": true,
+    "checkout_default": "standard_checkout"
+  },
+  "audit_events": [
+    {
+      "event_id": "FP-001",
+      "timestamp_utc": "2026-11-25T13:56:03.997906Z",
+      "action": "BASELINE",
+      "previous_state": null,
+      "new_state": "OFF",
+      "version_uuid": "PUBLIC_VERSION_BASELINE",
+      "approval": "Not applicable",
+      "evidence": "Flagsmith Management API",
+      "status": "VERIFIED",
+      "project": "FlagPilot AI",
+      "environment": "Development",
+      "feature": "flagpilot_demo_banner"
+    },
+    {
+      "event_id": "FP-002",
+      "timestamp_utc": "2026-11-26T11:40:45.373273Z",
+      "action": "PUBLISH",
+      "previous_state": "OFF",
+      "new_state": "ON",
+      "version_uuid": "PUBLIC_VERSION_PUBLICATION",
+      "approval": "Human-approved (notebook execution)",
+      "evidence": "Management API version history and prior SDK verification",
+      "status": "VERIFIED",
+      "project": "FlagPilot AI",
+      "environment": "Development",
+      "feature": "flagpilot_demo_banner"
+    },
+    {
+      "event_id": "FP-003",
+      "timestamp_utc": "2026-11-26T12:04:33.321000Z",
+      "action": "ROLLBACK",
+      "previous_state": "ON",
+      "new_state": "OFF",
+      "version_uuid": "PUBLIC_VERSION_ROLLBACK",
+      "approval": "Human-approved (notebook execution)",
+      "evidence": "Flagsmith Management API",
+      "status": "VERIFIED",
+      "project": "FlagPilot AI",
+      "environment": "Development",
+      "feature": "flagpilot_demo_banner"
+    },
+    {
+      "event_id": "FP-004",
+      "timestamp_utc": "2026-11-26T12:19:50.067854+00:00",
+      "action": "INDEPENDENT_VERIFICATION",
+      "previous_state": "OFF",
+      "new_state": "OFF",
+      "version_uuid": "PUBLIC_VERSION_ROLLBACK",
+      "approval": "Read-only verification",
+      "evidence": "Flagsmith Python SDK",
+      "status": "VERIFIED",
+      "project": "FlagPilot AI",
+      "environment": "Development",
+      "feature": "flagpilot_demo_banner"
+    },
+    {
+      "event_id": "FP-005",
+      "timestamp_utc": "2026-11-26T12:20:58.281193+00:00",
+      "action": "AUDIT_GENERATED",
+      "previous_state": "OFF",
+      "new_state": "OFF",
+      "version_uuid": "PUBLIC_VERSION_ROLLBACK",
+      "approval": "Read-only verification",
+      "evidence": "Management API and Python SDK",
+      "status": "VERIFIED",
+      "project": "FlagPilot AI",
+      "environment": "Development",
+      "feature": "flagpilot_demo_banner"
+    }
+  ],
+  "audit_scope": "Reconstructed lifecycle evidence using Flagsmith version history and verified notebook execution records. Not an immutable platform security audit.",
+  "status": "COMPLETED",
+  "public_evidence_disclosure": "Public submission copy of historical Development management evidence. Version identifiers are pseudonymized and numeric resource identifiers are redacted. Original evidence is preserved privately. Checksums apply to this sanitized copy.",
+  "integrity": {
+    "algorithm": "SHA-256",
+    "checksum": "f442f403d164c2070c943789259af66b9c331dc7a809a4c3cc64a797a43155ec",
+    "scope": "Report excluding integrity field"
+  }
+}

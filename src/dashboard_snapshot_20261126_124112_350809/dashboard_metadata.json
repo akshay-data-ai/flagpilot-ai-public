@@ -1,0 +1,20 @@
+{
+    "project": "FlagPilot AI",
+    "gradio_version": "6.31.0",
+    "application_variable": "app",
+    "application_type": "Blocks",
+    "tabs": [
+        "📊 Dashboard",
+        "🧠 AI Analyst",
+        "💬 AI Assistant",
+        "🛡️ Human Approval",
+        "📋 Audit History",
+        "⚙️ Flagsmith Integration"
+    ],
+    "tab_count": 6,
+    "component_count": 39,
+    "event_handler_count": 7,
+    "automatic_launch_enabled": false,
+    "production_rollout_allowed": false,
+    "management_api_exposed": false
+}

@@ -1,0 +1,29 @@
+{
+  "project": "FlagPilot AI",
+  "snapshot": "dashboard_snapshot_20261126_124112_350809",
+  "created_at_utc": "2026-11-26T12:41:12.416363+00:00",
+  "source_files": 3,
+  "files": {
+    "flagsmith_init.py": {
+      "sha256": "0c766ca1d12641fe00e462f17503139bcd156e0073b64084ba6aa6ac0891ca26",
+      "size_bytes": 396,
+      "lines": 18
+    },
+    "gemini_init.py": {
+      "sha256": "e390f1efc04f3e91e613b4197ba77a28f8bccb8311f34cee3ce80fcad6f34978",
+      "size_bytes": 333,
+      "lines": 14
+    },
+    "flagpilot_dashboard.py": {
+      "sha256": "b7bbf63c8f22fb6ce38cb8787998057b44b31299de13e10c2587243f79970dac",
+      "size_bytes": 4521,
+      "lines": 195
+    },
+    "dashboard_metadata.json": {
+      "sha256": "259ce9ca47597223ad8ec47f6c70df78374f742a33bd2736d1fe6993560b3855",
+      "size_bytes": 534
+    }
+  },
+  "credentials_intentionally_exported": false,
+  "source_execution_performed": false
+}

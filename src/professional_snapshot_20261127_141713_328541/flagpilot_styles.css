@@ -1,0 +1,225 @@
+
+.gradio-container {
+    max-width: 1500px !important;
+    margin: auto !important;
+}
+
+.fp-header {
+    background: linear-gradient(
+        125deg, #0f172a, #172554
+    );
+    border: 1px solid #334155;
+    border-radius: 16px;
+    padding: 26px;
+    margin-bottom: 12px;
+    color: white;
+}
+
+.fp-header h1 {
+    color: #f8fafc !important;
+    font-size: 30px;
+    font-weight: 800;
+    margin: 0;
+}
+
+.fp-subtitle {
+    color: #cbd5e1;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.fp-kpi-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+    gap: 14px;
+    margin: 14px 0;
+}
+
+.fp-kpi {
+    background: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 14px;
+    padding: 20px;
+    color: #f8fafc;
+}
+
+.fp-kpi-label {
+    color: #94a3b8;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.fp-kpi-value {
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.fp-kpi-caption {
+    color: #94a3b8;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.fp-green {
+    color: #4ade80;
+}
+
+.fp-blue {
+    color: #60a5fa;
+}
+
+.fp-notice {
+    background: #172554;
+    color: #dbeafe;
+    padding: 16px;
+    border-radius: 12px;
+    border-left: 4px solid #60a5fa;
+    margin: 10px 0;
+}
+
+.fp-warning {
+    background: #422006;
+    color: #fef3c7;
+    padding: 16px;
+    border-radius: 12px;
+    border-left: 4px solid #f59e0b;
+    margin: 10px 0;
+}
+
+.fp-footer {
+    color: #64748b;
+    text-align: center;
+    font-size: 12px;
+    padding: 20px;
+}
+
+@media (max-width: 900px) {
+    .fp-kpi-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    .fp-kpi-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+/* KPI card readability */
+
+.fp-kpi .fp-kpi-value {
+    color: #f8fafc !important;
+}
+
+.fp-kpi .fp-green {
+    color: #4ade80 !important;
+}
+
+.fp-kpi .fp-blue {
+    color: #60a5fa !important;
+}
+
+.fp-kpi .fp-kpi-label,
+.fp-kpi .fp-kpi-caption {
+    color: #cbd5e1 !important;
+}
+
+/* Recommendation and lifecycle panels */
+
+.fp-notice,
+.fp-notice h1,
+.fp-notice h2,
+.fp-notice h3,
+.fp-notice p,
+.fp-notice strong,
+.fp-notice b,
+.fp-notice span {
+    color: #eff6ff !important;
+}
+
+.fp-warning,
+.fp-warning p,
+.fp-warning strong,
+.fp-warning span {
+    color: #fef3c7 !important;
+}
+
+/* Header readability */
+
+.fp-header h1 {
+    color: #ffffff !important;
+}
+
+.fp-header .fp-subtitle {
+    color: #cbd5e1 !important;
+}
+
+/* Responsive application layout */
+
+.gradio-container {
+    width: 100% !important;
+    max-width: 1500px !important;
+    box-sizing: border-box !important;
+}
+
+.fp-kpi-grid,
+.fp-kpi,
+.fp-header,
+.fp-notice,
+.fp-warning {
+    min-width: 0 !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    overflow-wrap: anywhere;
+}
+
+.fp-kpi-value {
+    font-size: clamp(20px, 2.2vw, 28px);
+}
+
+/* More compact navigation */
+
+[role="tab"] {
+    font-size: 13px !important;
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+}
+
+/* Responsive tables and charts */
+
+.gradio-container img {
+    max-width: 100%;
+}
+
+.gradio-container .row {
+    min-width: 0 !important;
+}
+
+@media (max-width: 900px) {
+
+    .fp-header {
+        padding: 20px;
+    }
+
+    .fp-kpi-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+
+    .fp-kpi-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .fp-header h1 {
+        font-size: 24px;
+    }
+}
+

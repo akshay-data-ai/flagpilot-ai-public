@@ -1,0 +1,6 @@
+event_id,timestamp_utc,action,previous_state,new_state,version_uuid,approval,evidence,status,project,environment,feature
+FP-001,2026-11-25T13:56:03.997906Z,BASELINE,,OFF,PUBLIC_VERSION_BASELINE,Not applicable,Flagsmith Management API,VERIFIED,FlagPilot AI,Development,flagpilot_demo_banner
+FP-002,2026-11-26T11:40:45.373273Z,PUBLISH,OFF,ON,PUBLIC_VERSION_PUBLICATION,Human-approved (notebook execution),Management API version history and prior SDK verification,VERIFIED,FlagPilot AI,Development,flagpilot_demo_banner
+FP-003,2026-11-26T12:04:33.321000Z,ROLLBACK,ON,OFF,PUBLIC_VERSION_ROLLBACK,Human-approved (notebook execution),Flagsmith Management API,VERIFIED,FlagPilot AI,Development,flagpilot_demo_banner
+FP-004,2026-11-26T12:19:50.067854+00:00,INDEPENDENT_VERIFICATION,OFF,OFF,PUBLIC_VERSION_ROLLBACK,Read-only verification,Flagsmith Python SDK,VERIFIED,FlagPilot AI,Development,flagpilot_demo_banner
+FP-005,2026-11-26T12:20:58.281193+00:00,AUDIT_GENERATED,OFF,OFF,PUBLIC_VERSION_ROLLBACK,Read-only verification,Management API and Python SDK,VERIFIED,FlagPilot AI,Development,flagpilot_demo_banner

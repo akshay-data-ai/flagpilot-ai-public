@@ -1,0 +1,48 @@
+{
+  "project": "FlagPilot AI",
+  "snapshot": "application_snapshot_20261126_123945_891860",
+  "created_at_utc": "2026-11-26T12:39:45.977238+00:00",
+  "functions": [
+    "generate_recommendation",
+    "generate_ai_response",
+    "analyze_experiment_with_ai",
+    "ask_flagpilot",
+    "review_recommendation",
+    "request_production_rollout",
+    "get_dashboard_summary",
+    "approve_action",
+    "reject_action",
+    "chat_with_flagpilot",
+    "refresh_audit",
+    "check_flagsmith_connection",
+    "load_json_file",
+    "verify_file_checksum",
+    "restore_experiment_snapshot",
+    "restore_management_evidence"
+  ],
+  "function_count": 16,
+  "package_versions": {
+    "flagsmith": "6.7.0",
+    "google-genai": "2.12.1",
+    "gradio": "6.31.0",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.0"
+  },
+  "credentials_intentionally_included": false,
+  "files": {
+    "flagpilot_functions.py": {
+      "sha256": "4f0831048937767c60fa69df9a2fe3e1c3232e435524d8c4336a366d3dc1a9cf",
+      "size_bytes": 13743
+    },
+    "requirements.txt": {
+      "sha256": "9b8ad3ff30fe40c9b00a7e772b3f0c2c1934892968b41c4436f1bdf7adf794dc",
+      "size_bytes": 113
+    },
+    "ai_config.json": {
+      "sha256": "8e0d36bd5c9a63c8af55c26e959d30b36dace690035c12c530da26ce94fdd585",
+      "size_bytes": 228
+    }
+  }
+}

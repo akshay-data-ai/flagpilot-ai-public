@@ -1,0 +1,39 @@
+{
+  "project": "FlagPilot AI",
+  "module": "Controlled Feature Management",
+  "environment": "Development",
+  "feature": "flagpilot_demo_banner",
+  "snapshot": "management_snapshot_20261126_123630_406472",
+  "created_at_utc": "2026-11-26T12:36:31.021672+00:00",
+  "original_state": "OFF",
+  "published_state": "ON",
+  "rollback_state": "OFF",
+  "management_api_verified": true,
+  "sdk_verified": true,
+  "audit_checksum": "f442f403d164c2070c943789259af66b9c331dc7a809a4c3cc64a797a43155ec",
+  "management_completed": true,
+  "production_allowed": false,
+  "files": {
+    "flagpilot_management_audit.json": {
+      "sha256": "a8dd6b80e8bcb8173127018286499c3814c7496ad365ef28912fa659e70e2ea3",
+      "size_bytes": 4382
+    },
+    "flagpilot_management_audit.csv": {
+      "sha256": "2b0ee5b6092df308d346a8218c97dca6791eb246b09d166100d874efb9d0ab08",
+      "size_bytes": 1103
+    },
+    "SHA256SUMS.txt": {
+      "sha256": "bab74fe88cb97e48daacc5c748b350de9d70fd705c6c2a883f446008f9b2824f",
+      "size_bytes": 195
+    },
+    "README.txt": {
+      "sha256": "7e3ecbe6dfb5570163a438a3e3dbfeddb8e89995d68af3998223f598a05202ed",
+      "size_bytes": 1117
+    },
+    "FlagPilot_AI_Management_Evidence.zip": {
+      "sha256": "1b1f2dfa96d75a67d7e99133f1e9c70e10e9197a5e1bde75c2f23fbbc0c033f0",
+      "size_bytes": 2976
+    }
+  },
+  "public_evidence_disclosure": "Public submission copy of historical Development management evidence. Version identifiers are pseudonymized and numeric resource identifiers are redacted. Original evidence is preserved privately. Checksums apply to this sanitized copy."
+}

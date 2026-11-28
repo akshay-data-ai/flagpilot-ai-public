@@ -1,0 +1,9 @@
+{
+    "safe_startup_mode": true,
+    "allow_event_ingestion": false,
+    "allow_draft_creation": false,
+    "allow_feature_modification": false,
+    "allow_publication": false,
+    "allow_rollback": false,
+    "allow_production": false
+}

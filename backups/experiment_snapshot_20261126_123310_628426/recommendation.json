@@ -1,0 +1,10 @@
+{
+    "Recommended Action": "REVIEW EXPRESS CHECKOUT",
+    "Reason": "Express Checkout has a significantly higher simulated conversion rate.",
+    "Relative Lift (%)": 239.47,
+    "P-value": 0.008,
+    "Human Approval Required": true,
+    "Data Source": "Simulated",
+    "Production Rollout Allowed": false,
+    "Status": "Pending Review"
+}

@@ -1,0 +1,27 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+__pycache__/
+*.pyc
+.venv/
+venv/
+.cache/
+.ipynb_checkpoints/
+runtime_data/
+
+# Local credentials and runtime state
+*.log
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+runtime_data/
+data/
+.git/
+__pycache__/
+*.pyc

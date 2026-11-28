@@ -1,0 +1,17 @@
+{
+    "project": "FlagPilot AI",
+    "experiment": "checkout_experiment",
+    "data_source": "Simulated",
+    "saved_at_utc": "2026-11-26T12:33:10.710044+00:00",
+    "total_users": 100,
+    "control_users": 43,
+    "challenger_users": 57,
+    "control_rate": 0.09302325581395349,
+    "challenger_rate": 0.3157894736842105,
+    "relative_lift": 239.47368421052627,
+    "absolute_lift": 22.276621787025704,
+    "p_value": 0.008046592976550518,
+    "significance_threshold": 0.05,
+    "human_approval_required": true,
+    "production_rollout_allowed": false
+}

@@ -1,0 +1,67 @@
+{
+  "project": "FlagPilot AI",
+  "application_version": "2.0",
+  "created_at_utc": "2026-11-27T14:17:13.628375+00:00",
+  "environment": "Development",
+  "experiment_data_source": "Simulated",
+  "simulation_users": 100,
+  "management_events": 5,
+  "human_review_records": 2,
+  "total_audit_records": 7,
+  "dashboard_tabs": [
+    "📊 Executive Overview",
+    "📈 Experiment Intelligence",
+    "🧠 AI Analyst",
+    "💬 AI Assistant",
+    "🛡️ Release Governance",
+    "🚀 Management Lifecycle",
+    "📋 Audit Centre",
+    "⚙️ System Health"
+  ],
+  "tab_count": 8,
+  "component_count": 69,
+  "event_handler_count": 10,
+  "base_startup_sha256": "232a126af21b232ee529e817bd7e437c98f5ecfecb827d04cd3f90a5795bcede",
+  "production_rollout_allowed": false,
+  "management_writes_allowed": false,
+  "automatic_public_launch": false,
+  "fresh_runtime_professional_test": false,
+  "files": {
+    "01_integration_readiness.py": {
+      "sha256": "853cdab660b02160487effdb2d0025faecb635919f25e63f001c4c1638151502",
+      "size_bytes": 4490
+    },
+    "02_management_lifecycle.py": {
+      "sha256": "b81a0e16dacb53ead3e43bb89b40b15b8dfa8541ec6c111a3cd245d22bea0faa",
+      "size_bytes": 10480
+    },
+    "03_unified_audit.py": {
+      "sha256": "8fb614635ac71479c0abdd11ddee68b7b5c4a715c2dcc3a79363a40d70bb5b99",
+      "size_bytes": 11710
+    },
+    "04_persistent_approval_storage.py": {
+      "sha256": "11a0f2d36946bedb23669dc69766b2bf1de4e008ec217670e51cdcbd66c5fd23",
+      "size_bytes": 11673
+    },
+    "05_persistent_approval_callbacks.py": {
+      "sha256": "039d66b88b8cae110d6ec284a4eaf1c3eb88dbfb074b2b828587ce829106ce61",
+      "size_bytes": 13213
+    },
+    "06_enhanced_ai_analyst.py": {
+      "sha256": "c1c87df3bc9aa698ee281422a6f7b2a9b610e2a4921ae61d39dc7cee0caf73d4",
+      "size_bytes": 14943
+    },
+    "07_professional_dashboard.py": {
+      "sha256": "719860490b9fd0adc2c253acde04e92978a7d6aa2531a882c5f5b71d35323e5d",
+      "size_bytes": 23807
+    },
+    "flagpilot_styles.css": {
+      "sha256": "f5bab219821562317fc382a2bd850021eb81515accaed8749e081e7d8ef2862d",
+      "size_bytes": 3451
+    },
+    "approval_history_snapshot.json": {
+      "sha256": "ef94d7382f569674d2c8f85f8b05f2ecb168bc16ba05fdc9066bb1f4fd9fb950",
+      "size_bytes": 955
+    }
+  }
+}

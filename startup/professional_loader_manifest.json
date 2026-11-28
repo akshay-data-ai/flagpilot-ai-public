@@ -1,0 +1,11 @@
+{
+  "project": "FlagPilot AI",
+  "application_version": "2.0",
+  "created_at_utc": "2026-11-27T14:29:08.313149+00:00",
+  "loader_filename": "flagpilot_professional_loader.py",
+  "sha256": "7515634fcf45eb50f5af78f2ad312c1b64a054fc4e7159913d65a33f22b00747",
+  "automatic_public_launch": false,
+  "management_writes_allowed": false,
+  "production_rollout_allowed": false,
+  "fresh_runtime_test_completed": false
+}

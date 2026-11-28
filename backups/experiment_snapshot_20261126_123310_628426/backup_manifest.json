@@ -1,0 +1,85 @@
+{
+    "project": "FlagPilot AI",
+    "snapshot": "experiment_snapshot_20261126_123310_628426",
+    "created_at_utc": "2026-11-26T12:33:10.729368+00:00",
+    "data_source": "Simulated",
+    "datasets": {
+        "df": {
+            "filename": "flag_assignments.csv",
+            "rows": 20,
+            "columns": [
+                "User ID",
+                "Checkout Variant"
+            ],
+            "sha256": "678b305f6cc0fd72d07c8ca937cf989dea02772f19dcb52afcb0fec20a2d4a97"
+        },
+        "simulation_df": {
+            "filename": "simulation_data.csv",
+            "rows": 100,
+            "columns": [
+                "User ID",
+                "Checkout Variant",
+                "Purchased",
+                "Simulated"
+            ],
+            "sha256": "73c158f240eae8a928535f9c9f2d8e51531281a37ee2bc1d7082fc3c18f05468"
+        },
+        "experiment_summary": {
+            "filename": "experiment_summary.csv",
+            "rows": 2,
+            "columns": [
+                "Checkout Variant",
+                "Total_Users",
+                "Purchases",
+                "Conversion_Rate_%"
+            ],
+            "sha256": "12b90feb7703f41f1a90c6eb8932a3be4714cd474626e3a312b6c36130159e5e"
+        },
+        "audit_df": {
+            "filename": "approval_audit.csv",
+            "rows": 1,
+            "columns": [
+                "Timestamp",
+                "Reviewer",
+                "Experiment",
+                "Action",
+                "Decision",
+                "Data Source",
+                "Production Rollout",
+                "Flagsmith Modified"
+            ],
+            "sha256": "d2d6a9e37e943692e34affba29d0ebb82ef61406634950d0e06eaa5ed5db131a"
+        }
+    },
+    "files": {
+        "flag_assignments.csv": {
+            "size_bytes": 626,
+            "sha256": "678b305f6cc0fd72d07c8ca937cf989dea02772f19dcb52afcb0fec20a2d4a97"
+        },
+        "simulation_data.csv": {
+            "size_bytes": 4078,
+            "sha256": "73c158f240eae8a928535f9c9f2d8e51531281a37ee2bc1d7082fc3c18f05468"
+        },
+        "experiment_summary.csv": {
+            "size_bytes": 113,
+            "sha256": "12b90feb7703f41f1a90c6eb8932a3be4714cd474626e3a312b6c36130159e5e"
+        },
+        "approval_audit.csv": {
+            "size_bytes": 233,
+            "sha256": "d2d6a9e37e943692e34affba29d0ebb82ef61406634950d0e06eaa5ed5db131a"
+        },
+        "experiment_metrics.json": {
+            "size_bytes": 556,
+            "sha256": "7c4091cb9ca76a59f6cb8a7c1753e61dc05c35a6d82b4f9b963acb9f4cc8681d"
+        },
+        "recommendation.json": {
+            "size_bytes": 340,
+            "sha256": "78e07c07134efd5ad874ffd93334b24f75b2501d60fc8b536a96f43190d46532"
+        },
+        "safety_config.json": {
+            "size_bytes": 237,
+            "sha256": "15a27d988e97de001adb9ba9ea65adc61a888ea6fda92a45788fdd4a10320310"
+        }
+    },
+    "credentials_included": false
+}

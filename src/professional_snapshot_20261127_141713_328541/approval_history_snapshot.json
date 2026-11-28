@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "project": "FlagPilot AI",
+  "updated_at_utc": "2026-11-27T14:17:13.599106+00:00",
+  "record_count": 2,
+  "production_rollout_allowed": false,
+  "records": [
+    {
+      "Timestamp": "2026-11-26T12:28:04.837487+00:00",
+      "Reviewer": "Demo Reviewer",
+      "Experiment": "Checkout Optimization Experiment",
+      "Action": "REVIEW EXPRESS CHECKOUT",
+      "Decision": "Approved",
+      "Data Source": "Simulated",
+      "Production Rollout": "Blocked",
+      "Flagsmith Modified": false
+    },
+    {
+      "Timestamp": "2026-11-27T14:15:34.083432+00:00",
+      "Reviewer": "Demo Reviewer",
+      "Experiment": "Checkout Optimization Experiment",
+      "Action": "REVIEW EXPRESS CHECKOUT",
+      "Decision": "Approved",
+      "Data Source": "Simulated",
+      "Production Rollout": "Blocked",
+      "Flagsmith Modified": false
+    }
+  ],
+  "records_sha256": "b734257465dceb423a47351fd66e1d0d10468bd74d0dbd7b576360701c26a866"
+}
