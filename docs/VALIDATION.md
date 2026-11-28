@@ -42,18 +42,41 @@ User-performed hosted checks verified:
 - Five historical management events.
 - Nine combined audit records.
 
-The corrected candidate has not yet undergone
-its final hosted regression test.
+## Corrected Railway Release — 29 November 2026 (IST)
+
+| Hosted module | Result |
+|---|---|
+| Executive Overview | Passed |
+| Experiment Intelligence | Passed |
+| AI Analyst | Fresh response received |
+| AI Assistant | Numerical consistency verified |
+| Release Governance | Approval recorded |
+| Management Lifecycle | Five historical events restored |
+| Audit Centre | Ten records displayed |
+| System Health | Live Flagsmith connection successful |
+
+The corrected application restored all four existing human reviews
+at redeployment. A fifth review was subsequently recorded: four approvals
+and one rejection in total. The fifth review has not been restart-tested.
+The displayed assistant metrics matched the dashboard: control 9.30%,
+challenger 31.58%, relative lift 239.47%, absolute lift 22.28 percentage
+points and p-value 0.0080. The data remains simulated.
+
+The live Development SDK check confirmed the demo banner was disabled,
+the checkout experiment enabled and its default standard_checkout.
+Production rollout and management writes remained blocked.
+These hosted results are based on user-provided screenshots and deployment logs.
 
 ## Backup Status
 
-A private Google Drive checkpoint contains
-100 project files with verified checksums.
+A final private Google Drive checkpoint contains 126 archived files
+with verified integrity, including both 53-file release packages,
+notebook copies and validation reports. The earlier checkpoint is preserved.
 
 All four development notebooks were archived
 separately.
 
-The fourth cloud review is documented through
+The latest cloud review history is documented through
 screenshot-derived evidence.
 
 A direct independent export of the active
